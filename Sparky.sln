@@ -15,6 +15,14 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bongo.Models", "src\Bongo.M
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bongo.Web", "src\Bongo.Web\Bongo.Web.csproj", "{A985F3E5-D2D1-416C-AF42-6B29DC2FA9BB}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bongo.Core.Tests", "tests\Bongo.Core.Tests\Bongo.Core.Tests.csproj", "{D1AC65C2-680D-415D-A745-99D4AE9BE10E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bongo.DataAccess.Tests", "tests\Bongo.DataAccess.Tests\Bongo.DataAccess.Tests.csproj", "{9CA5224F-B7E6-4821-A668-68C6E0D9A970}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bongo.Models.Tests", "tests\Bongo.Models.Tests\Bongo.Models.Tests.csproj", "{5D25240D-7578-4BED-A161-6FCF1E74E1DE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bongo.Web.Tests", "tests\Bongo.Web.Tests\Bongo.Web.Tests.csproj", "{5B852F0B-19E3-4664-BF8F-C4D4AF6A9D0D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
